@@ -1,0 +1,7 @@
+source,external_id,name,email,message,reply_permission
+web,web-001,Maya Example,maya@example.com,Could you share the pricing for a starter package?,yes
+instagram,ig-002,Arun Example,arun@example.net,I would like to book an appointment next Monday.,yes
+email,mail-003,Nila Example,nila@example.org,The reporting page shows an error.,yes
+web,web-004,Ravi Example,ravi@example.com,Could you tell me more about your services?,no
+phone,phone-005,Sam Example,sam@example.net,Please stop contacting me.,yes
+web,web-006,Leah Example,leah@example.org,How much does a booking cost and is Friday available?,yes
