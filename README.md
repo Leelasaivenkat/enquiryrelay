@@ -1,5 +1,7 @@
 # EnquiryRelay
 
+**Actual workflow video:** [Watch the captioned terminal walkthrough (MP4)](docs/project-walkthrough.mp4) — Actual inquiry intake, approved local draft, manual send-status tracking, follow-up and close. Recorded local interaction with synthetic data; no narration.
+
 **Turn inbound enquiries into a clear, human-approved follow-up queue — offline.**
 
 A practical single-operator desk for small teams, independent consultants, or local service businesses who receive enquiries through several channels but don't want to lose them in spreadsheets or send unreviewed messages. Capture inquiries, route them using transparent rules, review generated drafts, approve exact revisions, and let a local worker prepare the draft at the chosen time. Record a manual send to schedule an internal follow-up; nothing is sent by EnquiryRelay.
